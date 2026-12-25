@@ -113,16 +113,6 @@ The dashboard uses four bookmarks to provide dynamic visualization options:
 
 Users can switch between visualization types to explore financial trends from different perspectives.
 
-## Dashboard Preview
-
-### Page 1 - Transaction Trend Analysis
-
-![Transaction Trend Analysis](Dashboard_1.png)
-
-### Page 2 - Detailed Transaction Analysis
-
-![Detailed Transaction Analysis](Dashboard_2.png)
-
 ## Business Applications
 
 - Digital payment analytics.
@@ -138,8 +128,6 @@ Users can switch between visualization types to explore financial trends from di
 
 UPI-Transaction-Analysis/
 ├── Upi_Transaction Analysis.pbix
-├── Dashboard_1.png
-├── Dashboard_2.png
 └── README.md
 
 ## How to Run the Project
