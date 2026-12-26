@@ -25,6 +25,13 @@ The interactive dashboard transforms transaction data into meaningful insights t
 | Power BI Slicers | Interactive filtering and data exploration |
 | Power BI Matrix | Detailed financial reporting |
 
+## Dashboard
+
+![Dashboard P1](https://github.com/user-attachments/assets/c909bc52-7453-4f1f-8643-8fe3a7c5a6ed)
+
+![Dashboard P2](https://github.com/user-attachments/assets/6ee63fa9-755c-4e0a-b775-afc9c3fd7bb1)
+
+
 ## Dataset Description
 
 The project uses a UPI transaction dataset containing financial transactions, customer demographics, banking information, and payment details.
